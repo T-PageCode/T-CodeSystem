@@ -14,7 +14,7 @@ const launchpadProgram = document.querySelectorAll(".launchpad-program");
 const login = document.getElementById("login");
 const loginButton = document.getElementById("login-button");
 const message = document.getElementById("message");
-const warningNo = document.getElementById("warning-no");
+const warningCancel = document.getElementById("warning-cancel");
 const warningButtons = document.querySelectorAll("#warning button");
 const bug = document.getElementById("bug");
 const warning = document.getElementById("warning");
@@ -346,11 +346,11 @@ function getTime() {
 };
 getTime();
 setInterval(getTime,1000);
-warningNo.addEventListener("mouseenter",() => {
-    warningNo.innerText = "确定";
+warningCancel.addEventListener("mouseenter",() => {
+    warningCancel.innerText = "确定";
 })
-warningNo.addEventListener("mouseleave",() => {
-    warningNo.innerText = "取消";
+warningCancel.addEventListener("mouseleave",() => {
+    warningCancel.innerText = "取消";
 })
 warningButtons.forEach((e) => {
     e.onclick = () => {
